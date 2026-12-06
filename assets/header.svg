@@ -65,7 +65,4 @@
     <circle cx="144" cy="91" r="5" fill="none" stroke="#30363d"/>
   </g>
 
-  <text x="850" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#5ac54f">▌
-    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
-  </text>
 </svg>
