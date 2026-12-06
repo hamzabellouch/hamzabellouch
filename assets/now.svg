@@ -4,24 +4,58 @@
       <stop offset="0%" stop-color="#0d1117"/>
       <stop offset="100%" stop-color="#161b22"/>
     </linearGradient>
+
+    <clipPath id="clip1">
+      <rect x="32" y="0" height="44" width="0">
+        <animate attributeName="width"
+          values="0;355;355;0;0"
+          keyTimes="0;0.12;0.29;0.33;1"
+          dur="12s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+
+    <clipPath id="clip2">
+      <rect x="32" y="0" height="44" width="0">
+        <animate attributeName="width"
+          values="0;0;636;636;0;0"
+          keyTimes="0;0.33;0.48;0.62;0.66;1"
+          dur="12s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+
+    <clipPath id="clip3">
+      <rect x="32" y="0" height="44" width="0">
+        <animate attributeName="width"
+          values="0;0;208;208;0"
+          keyTimes="0;0.66;0.76;0.95;1"
+          dur="12s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
   </defs>
+
   <rect width="720" height="44" fill="url(#bg2)"/>
   <rect x="0" y="0" width="720" height="1" fill="#21262d"/>
   <rect x="0" y="43" width="720" height="1" fill="#21262d"/>
+
   <text x="14" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#5ac54f" opacity="0.55">&gt;</text>
-  <text x="32" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#c9d1d9">
-    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.24;0.33;1" dur="12s" repeatCount="indefinite"/>
+
+  <text x="32" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#c9d1d9" clip-path="url(#clip1)">
     Industrial Technologies Engineering graduate.
   </text>
-  <text x="32" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#c9d1d9">
-    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.34;0.57;0.66;1" dur="12s" repeatCount="indefinite"/>
+
+  <text x="32" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#c9d1d9" clip-path="url(#clip2)">
     strong interest in technology, software development, cybersecurity, and innovation.
   </text>
-  <text x="32" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#c9d1d9">
-    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.67;0.90;1" dur="12s" repeatCount="indefinite"/>
+
+  <text x="32" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#c9d1d9" clip-path="url(#clip3)">
     CEO Founder of tknoglobal.
   </text>
-  <rect x="692" y="15" width="8" height="16" fill="#5ac54f" rx="1">
+
+  <rect x="34" y="15" width="8" height="16" fill="#5ac54f" rx="1">
+    <animate attributeName="x"
+      values="34;389;389;34;34;670;670;34;34;242;242;34"
+      keyTimes="0;0.12;0.29;0.33;0.331;0.48;0.62;0.66;0.661;0.76;0.95;1"
+      dur="12s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.45;0.5;1" dur="1.05s" repeatCount="indefinite"/>
   </rect>
 </svg>
